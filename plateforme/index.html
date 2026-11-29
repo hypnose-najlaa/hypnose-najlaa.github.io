@@ -458,7 +458,7 @@ $('#sGo').onclick=suggest;
 
 
 /* ---------- website requests (Hostinger API) ---------- */
-const API='../api/leads.php';
+const API='https://enchanted-cornflowerblue-dunlin-90.hostingersite.com/api/leads.php';
 let LEADS=null, LD_ERR='';
 const LD_ST={nouveau:['Nouvelle','bad'],contacte:['Contactée','warn'],rdv:['RDV pris','ok'],patient:['Devenue patient','ok'],sans_suite:['Sans suite','']};
 const ldKey=()=>{try{return localStorage.getItem('nh-key')||''}catch(e){return ''}};

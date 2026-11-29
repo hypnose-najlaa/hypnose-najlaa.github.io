@@ -987,7 +987,7 @@ function renderLeadForm(){const f=document.getElementById('leadForm');if(!f)retu
     if(!d.consent){msg.textContent=z.consent;msg.classList.add('err');return}
     d.source=(src.join(' · ')||(document.referrer?'Site · '+new URL(document.referrer).hostname:'Site'))+' · '+L.toUpperCase();
     const b=document.getElementById('lfBtn');b.disabled=true;msg.textContent=z.sending;
-    try{const r=await fetch('api/lead.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
+    try{const r=await fetch('https://enchanted-cornflowerblue-dunlin-90.hostingersite.com/api/lead.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)});
       if(r.status===429)throw new Error('many');if(!r.ok)throw new Error('http');
       if(window.fbq)try{fbq('track','Lead')}catch(_){}
       const card=document.getElementById('demande');card.querySelector('form').outerHTML=`<div class="lf-done"><span class="script">${z.done}</span><p>${z.doneP}</p></div>`;}
